@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MSZ Phone</string>
+    <string name="no_helper">MSZ Helper نصب نیست. اول MSZ Helper را نصب کن، بعد این اپ را دوباره باز کن.</string>
+    <string name="no_access">ارتباط با MSZ Helper برقرار نشد. هر دو اپ باید با یک کلید امضا شده باشند و MSZ Helper باید اول نصب شود. در صورت نیاز هر دو را دوباره نصب کن.</string>
+    <string name="btn_a11y">دسترسی‌پذیری</string>
+    <string name="btn_settings">تنظیمات</string>
+    <string name="btn_refresh">تازه‌سازی</string>
+    <string name="p_mic">مجوز میکروفون (MSZ Helper)</string>
+    <string name="p_phone">مجوز وضعیت تماس (MSZ Helper)</string>
+    <string name="p_a11y">سرویس دسترسی‌پذیری (MSZ Helper)</string>
+    <string name="empty">هنوز ضبطی وجود ندارد</string>
+    <string name="play_failed">پخش این ضبط ممکن نشد</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="delete">حذف</string>
+    <string name="delete_confirm">این ضبط حذف شود؟</string>
+    <string name="dir_in">ورودی</string>
+    <string name="dir_out">خروجی</string>
+    <string name="unknown_num">شماره ناشناس</string>
+    <string name="st_auto">ضبط خودکار تماس‌ها</string>
+    <string name="st_source">منبع صدا</string>
+    <string name="st_filter">ضبط شود</string>
+    <string name="filter_all">همه تماس‌ها</string>
+    <string name="filter_unknown">فقط شماره‌هایی که در مخاطبین نیستند</string>
+    <string name="st_speaker">روشن کردن بلندگو هنگام تماس (برای گرفتن صدای طرف مقابل)</string>
+    <string name="st_days">حذف خودکار بعد از N روز (۰ = هرگز)</string>
+    <string name="st_save">ذخیره</string>
+    <string name="saved">ذخیره شد</string>
+    <string name="src_vrec">تشخیص صدا</string>
+    <string name="src_vcomm">ارتباط صوتی</string>
+    <string name="src_mic">میکروفون</string>
+    <string name="src_unproc">بدون پردازش</string>
+    <string name="src_vcall">تماس صوتی (فقط اپ‌های سیستمی)</string>
+    <string name="legal">فقط وقتی تماس را ضبط کن که رضایت طرف مقابل را داری.</string>
+</resources>

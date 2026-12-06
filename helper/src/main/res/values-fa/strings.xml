@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MSZ Helper</string>
+    <string name="a11y_desc">MSZ Helper از این سرویس فقط برای فعال‌ماندن دسترسی میکروفون هنگام ضبط تماس استفاده می‌کند. محتوای صفحه را نمی‌خواند.</string>
+    <string name="h_title">MSZ Helper تماس‌ها را برای MSZ Phone ضبط می‌کند. اول مجوزها را بده، بعد سرویس دسترسی‌پذیری را روشن کن.</string>
+    <string name="h_perm_btn">دادن مجوزها</string>
+    <string name="h_a11y_btn">باز کردن تنظیمات دسترسی‌پذیری</string>
+    <string name="s_mic">میکروفون</string>
+    <string name="s_phone">وضعیت تماس</string>
+    <string name="s_contacts">مخاطبین (برای فیلتر «فقط شماره‌های ناشناس»)</string>
+    <string name="s_a11y">سرویس دسترسی‌پذیری</string>
+    <string name="h_legal">فقط وقتی تماس را ضبط کن که رضایت طرف مقابل را داری. قوانین در کشورهای مختلف فرق دارد. ضبط‌ها به‌صورت خصوصی داخل همین اپ ذخیره می‌شوند و فقط در MSZ Phone دیده می‌شوند.</string>
+    <string name="notif_channel">ضبط تماس</string>
+    <string name="notif_title">در حال ضبط تماس</string>
+</resources>

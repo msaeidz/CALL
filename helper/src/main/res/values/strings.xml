@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MSZ Helper</string>
+    <string name="a11y_desc">MSZ Helper uses this service only to keep microphone access active while recording phone calls. It does not read your screen.</string>
+    <string name="h_title">MSZ Helper records calls for MSZ Phone. Grant the permissions, then enable the accessibility service.</string>
+    <string name="h_perm_btn">Grant permissions</string>
+    <string name="h_a11y_btn">Open accessibility settings</string>
+    <string name="s_mic">Microphone</string>
+    <string name="s_phone">Phone state</string>
+    <string name="s_contacts">Contacts (for the \"unknown numbers only\" filter)</string>
+    <string name="s_a11y">Accessibility service</string>
+    <string name="h_legal">Only record calls when you have the other person\'s consent. Laws differ by country. Recordings are stored privately inside this app and are visible only in MSZ Phone.</string>
+    <string name="notif_channel">Call recording</string>
+    <string name="notif_title">Recording call</string>
+</resources>
